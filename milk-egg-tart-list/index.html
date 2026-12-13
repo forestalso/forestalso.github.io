@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+<meta name="theme-color" content="#f6ead4" />
+<title>香港蛋挞测评 · 奶蛋带路</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- 初始页 -->
+<section id="intro" class="view intro is-active" aria-label="初始页面">
+  <div class="intro-stage">
+    <img src="assets/cover.webp" alt="一盘金黄的蛋挞，中间坐着一只奶蛋" />
+    <div class="intro-shade"></div>
+
+    <div class="intro-brand">香港蛋挞测评</div>
+    <button class="tart-hit" id="startBtn" aria-label="点击奶蛋蛋挞，进入测评"></button>
+  </div>
+</section>
+
+<!-- 测评主页 -->
+<section id="main" class="view main" aria-label="蛋挞测评主页面">
+  <div class="main-bg"></div>
+  <div class="main-veil"></div>
+
+  <div class="main-inner">
+    <header class="topbar">
+      <button class="back-btn" id="backBtn" aria-label="返回初始页">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="topbar-count"><span id="topIndex">01</span><small>/ 32</small></div>
+      <button class="nav-btn dir-btn" id="dirBtn" aria-label="打开店铺目录" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+
+    <div class="card-zone" id="cardZone">
+      <div class="card-stage" id="cardStage"></div>
+    </div>
+
+    <footer class="controls">
+      <div class="nav-row">
+        <button class="nav-btn" id="prevBtn" aria-label="上一家">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+        <button class="nav-btn" id="nextBtn" aria-label="下一家">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <div class="directory" id="directory" hidden>
+    <div class="directory-panel" role="dialog" aria-modal="true" aria-label="店铺目录">
+      <div class="directory-head">
+        <div>
+          <h2>店铺目录</h2>
+          <p>点选店名，直接查看测评</p>
+        </div>
+        <button class="dir-close" id="dirClose" aria-label="关闭目录">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="directory-list" id="directoryList"></div>
+    </div>
+  </div>
+</section>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
